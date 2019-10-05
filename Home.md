@@ -15,3 +15,5 @@ Check checkbox **(7)** to use Artifact Subspace Reconstruction (ASR). ASR is des
 Check checkbox **(11)** to perform additional removal of bad data periods. Edit box **(12)** sets the maximum percentage of contaminated channels that are tolerated in the final output data for each considered window. Edit box **(13)** sets the noise threshold for labeling a channel as contaminated.
 
 Check checkbox **(14)** allow plotting rejection results overlaid on the original data. This options is useful to visually assess the performance of a given method.
+
+Additional parameters are accessible through the command interface of the clean_artifacts function.
