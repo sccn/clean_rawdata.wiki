@@ -4,5 +4,5 @@ Notes: This plugin uses the Signal Processing toolbox for pre- and post-processi
 
 Below we detail the GUI interface. Individual function contain additional help information.
 
-![](gui_interface.png)
+![](gui_interface.png =250x)
 
