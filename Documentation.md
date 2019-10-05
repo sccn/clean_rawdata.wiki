@@ -1,6 +1,6 @@
-This plugin removes low-frequency drifts, flatline channels, noisy channels, short-time bursts and incompletely repaired segments from the data. Hopefully parameter tuning should be the exception when using this function -- however, there are 3 parameters governing how aggressively bad channels, bursts, and irrecoverable time windows are being removed, plus several detail parameters that only need tuning under special circumstances.
+The Clean Rawdata plug-in (version 2.0) interface has been redesigned and will soon become the default EEGLAB method for removing artifacts from EEG and related data. The plug-in detects and can separate low-frequency drifts, flatline and noisy channels from the data. It can also apply ASR (automated subspace removal) to detect and reject or remove high-amplitude non-brain ('artifact') activity (produced by eye blinks, muscle activity, sensor motion, etc.) by comparing its structure to that of known artifact-free reference data, thereby revealing and recovering (possibly smaller) EEG background activity that lies outside the subspace spanned by the artifact processes.
 
-Notes: This plugin uses the Signal Processing toolbox for pre- and post-processing of the data (removing drifts, channels and time windows); the core ASR method (clean_asr) does not require this toolbox but you will need high-pass filtered data if you use it directly.
+**Notes:** This plugin uses the Signal Processing toolbox for pre- and post-processing of the data (removing drifts, channels and time windows); the core ASR method (clean_asr) does not require this toolbox but you will need high-pass filtered data if you use it directly.
 
 Below we detail the GUI interface. Individual function contain additional help information.
 
