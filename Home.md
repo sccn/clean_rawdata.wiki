@@ -223,21 +223,21 @@ related functions reasonably.
 Supplementary Materials
 -----------------------
 
-[A power point slides by Christian Kothe](ASR.pdf "wikilink"):
+[A power point slides by Christian Kothe](files/ASR.pdf):
 This is a nice explanation of the principle by Christian himself.
 
 [The most detailed description of
-ASR](AsrDescription.pdf "wikilink"): I wrote probably the **most
+ASR](files/AsrDescription.pdf): I wrote probably the **most
 detailed (but still without all the details) description of ASR** with
 great help of my colleagues, Chiyuang Chang and Shawn Hsu. This is one
 of supplements from Loo et al. (2019).
 
-[ASR for dummies](AsrForDummies_ver21_web.pdf "wikilink"): I
+[ASR for dummies](files/AsrForDummies_ver21_web.pdf): I
 also made a presentation material to explain the principle of ASR using
 an analogy.
 
 [My EEGLAB workshop
-slides:](PreprocessingPipelineAndUtilityTools.pdf)
+slides:](files/PreprocessingPipelineAndUtilityTools.pdf)
 This is the file I distributed in [the 25th EEGLAB workshop at JAIST
 Tokyo satellite, Tokyo](https://eeglab.org/workshops/EEGLAB_2017_Japan.html).
 
