@@ -1,4 +1,4 @@
-See the project [README](https://github.com/clean_rawdata/SIFT/blob/master/README.md) file for more information.
+See the project [README](https://github.com/sccn/clean_rawdata/blob/master/README.md) file for more information.
 
 Refer to the menus on the right for the different sections of this tutorial.
 
